@@ -27,17 +27,14 @@
       box-shadow: 0 16px 40px rgba(0,0,0,.28);
     }
     .avatar {
-      width: 72px; height: 72px;
+      width: 112px; height: 112px;
       margin: 0 auto 17px;
-      display: grid; place-items: center;
+      display: block;
+      object-fit: cover;
+      object-position: center;
       border-radius: 50%;
       border: 3px solid #f5c928;
       outline: 2px solid #d8a900;
-      background: radial-gradient(circle at 35% 25%, #f4d56b, #a44b23 42%, #17243c 75%);
-      color: white;
-      font-size: 23px;
-      font-weight: 800;
-      letter-spacing: -1px;
       box-shadow: 0 0 0 4px #27364c;
     }
     h1 {
@@ -121,7 +118,7 @@
 </head>
 <body>
   <main class="landing-card">
-    <div class="avatar" aria-label="Gautam Kumar Jha">GJ</div>
+    <img class="avatar" src="profile-gautam.webp" alt="GAUTAM KUMAR JHA profile photo">
     <h1>GAUTAM KUMAR JHA <span class="verified">✔</span></h1>
     <p class="tagline">NIFTY • BANKNIFTY • OPTIONS</p>
     <p class="subline">Daily Intraday Trading Signals &amp; Analysis</p>
